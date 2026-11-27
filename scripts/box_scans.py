@@ -61,7 +61,7 @@ BROCHURES = [
     ("Preview MX18", "mx18", ["rodec-073", "rodec-073_002"]),
     ("MX100", "mx100", ["rodec-024_002", "rodec-024"]),
     ("MX180", "mx180", ["rodec-023_002", "rodec-023"]),
-    ("MX130", "mx130", ["rodec-019_002", "rodec-019"]),
+    ("MX130 E: economical version", "mx130", ["rodec-019_002", "rodec-019"]),
     # general
     ("Rodec 25! 1954-1979", None, ["rodec-029", "rodec-029_002", "rodec-029_003"]),
     ("Rodec celebrates: the new faces", None, ["rodec-043", "rodec-043_002"]),
@@ -136,7 +136,6 @@ REPLACES = {
     "MX18: the digital-ready mixer": "MX18",
     "MX100": "MX100",
     "MX180": "MX180",
-    "MX130": "MX130",
     "Rodec celebrates: the new faces": "The new faces",
     "Matériel audio-visuel de qualité depuis 1954": "Sound Machines",
 }

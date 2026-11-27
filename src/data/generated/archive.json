@@ -1274,11 +1274,18 @@
    "title": "The link between night & day",
    "pages": [
     {
-     "src": "/media/brochures/the-link-between-night-day-000.webp",
-     "thumb": "/media/brochures/the-link-between-night-day-000.thumb.webp",
-     "w": 941,
-     "h": 1284,
+     "src": "/media/brochures/the-link-between-night-day-001.webp",
+     "thumb": "/media/brochures/the-link-between-night-day-001.thumb.webp",
+     "w": 1414,
+     "h": 2000,
      "alt": "Rodec brochure: The link between night & day, page 1"
+    },
+    {
+     "src": "/media/brochures/the-link-between-night-day-002.webp",
+     "thumb": "/media/brochures/the-link-between-night-day-002.thumb.webp",
+     "w": 2000,
+     "h": 1414,
+     "alt": "Rodec brochure: The link between night & day, page 2"
     }
    ]
   },
@@ -2557,6 +2564,14 @@
    "caption": "Eric Powa B - La Rocca - Out Soon Magazine"
   },
   {
+   "src": "/media/djs/gene-farris-stubru-truck-city-parade-ghent.webp",
+   "thumb": "/media/djs/gene-farris-stubru-truck-city-parade-ghent.thumb.webp",
+   "w": 1200,
+   "h": 1600,
+   "alt": "Gene Farris @ StuBru truck, City Parade Ghent with a Rodec mixer",
+   "caption": "Gene Farris @ StuBru truck, City Parade Ghent"
+  },
+  {
    "src": "/media/djs/george-at-la-bush.webp",
    "thumb": "/media/djs/george-at-la-bush.thumb.webp",
    "w": 526,
@@ -2579,6 +2594,14 @@
    "h": 300,
    "alt": "Kevin Saunderson with a Rodec mixer",
    "caption": "Kevin Saunderson"
+  },
+  {
+   "src": "/media/djs/kim-mathijs-ed-kim.webp",
+   "thumb": "/media/djs/kim-mathijs-ed-kim.thumb.webp",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Kim Mathijs (Ed & Kim) with a Rodec mixer",
+   "caption": "Kim Mathijs (Ed & Kim)"
   },
   {
    "src": "/media/djs/laurent-garnier-the-end-london.webp",
@@ -2699,6 +2722,38 @@
    "h": 600,
    "alt": "The Magician @The Fuse 2002 with a Rodec mixer",
    "caption": "The Magician @The Fuse 2002"
+  },
+  {
+   "src": "/media/djs/tomaz-bunktek-party-jh-bunker-glabbeek.webp",
+   "thumb": "/media/djs/tomaz-bunktek-party-jh-bunker-glabbeek.thumb.webp",
+   "w": 338,
+   "h": 450,
+   "alt": "Tomaz @ BunkTek party, JH Bunker Glabbeek with a Rodec mixer",
+   "caption": "Tomaz @ BunkTek party, JH Bunker Glabbeek"
+  },
+  {
+   "src": "/media/djs/tomaz-montini-reunion-2009.webp",
+   "thumb": "/media/djs/tomaz-montini-reunion-2009.thumb.webp",
+   "w": 649,
+   "h": 483,
+   "alt": "Tomaz @ Montini reunion 2009 with a Rodec mixer",
+   "caption": "Tomaz @ Montini reunion 2009"
+  },
+  {
+   "src": "/media/djs/tomaz-silo.webp",
+   "thumb": "/media/djs/tomaz-silo.thumb.webp",
+   "w": 850,
+   "h": 850,
+   "alt": "Tomaz @ Silo with a Rodec mixer",
+   "caption": "Tomaz @ Silo"
+  },
+  {
+   "src": "/media/djs/tomaz-on-some-boat.webp",
+   "thumb": "/media/djs/tomaz-on-some-boat.thumb.webp",
+   "w": 640,
+   "h": 480,
+   "alt": "Tomaz on some boat with a Rodec mixer",
+   "caption": "Tomaz on some boat"
   },
   {
    "src": "/media/djs/zzino-in-montini.webp",

@@ -3014,14 +3014,14 @@
      {
       "src": "/media/brochures/mx34-001.webp",
       "thumb": "/media/brochures/mx34-001.thumb.webp",
-      "w": 1395,
+      "w": 1414,
       "h": 2000,
       "alt": "Rodec brochure: MX34, page 1"
      },
      {
       "src": "/media/brochures/mx34-002.webp",
       "thumb": "/media/brochures/mx34-002.thumb.webp",
-      "w": 1395,
+      "w": 1414,
       "h": 2000,
       "alt": "Rodec brochure: MX34, page 2"
      }
@@ -3267,18 +3267,37 @@
     "title": "MX130",
     "pages": [
      {
-      "src": "/media/brochures/box-mx130-001.webp",
-      "thumb": "/media/brochures/box-mx130-001.thumb.webp",
-      "w": 1421,
+      "src": "/media/brochures/mx130-001.webp",
+      "thumb": "/media/brochures/mx130-001.thumb.webp",
+      "w": 1414,
       "h": 2000,
-      "alt": "Rodec MX130, page 1"
+      "alt": "Rodec brochure: MX130, page 1"
      },
      {
-      "src": "/media/brochures/box-mx130-002.webp",
-      "thumb": "/media/brochures/box-mx130-002.thumb.webp",
+      "src": "/media/brochures/mx130-002.webp",
+      "thumb": "/media/brochures/mx130-002.thumb.webp",
+      "w": 1414,
+      "h": 2000,
+      "alt": "Rodec brochure: MX130, page 2"
+     }
+    ]
+   },
+   {
+    "title": "MX130 E: economical version",
+    "pages": [
+     {
+      "src": "/media/brochures/box-mx130-e-economical-version-001.webp",
+      "thumb": "/media/brochures/box-mx130-e-economical-version-001.thumb.webp",
+      "w": 1421,
+      "h": 2000,
+      "alt": "Rodec MX130 E: economical version, page 1"
+     },
+     {
+      "src": "/media/brochures/box-mx130-e-economical-version-002.webp",
+      "thumb": "/media/brochures/box-mx130-e-economical-version-002.thumb.webp",
       "w": 1436,
       "h": 2000,
-      "alt": "Rodec MX130, page 2"
+      "alt": "Rodec MX130 E: economical version, page 2"
      }
     ],
     "box": true
